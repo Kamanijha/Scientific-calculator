@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scientific Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="calculator" aria-label="Scientific calculator">
+        <header class="display-wrap">
+          <button class="icon-btn" id="historyBtn" aria-label="Toggle history">
+            <span aria-hidden="true">⟲</span>
+          </button>
+          <div class="display">
+            <div class="expression" id="expression" aria-live="polite"></div>
+            <div class="result" id="result" aria-live="polite">0</div>
+          </div>
+        </header>
+
+        <aside class="history-panel hidden" id="historyPanel" aria-label="Calculation history">
+          <div class="history-header">
+            <h2>History</h2>
+            <button class="small-btn" id="clearHistoryBtn">Clear</button>
+          </div>
+          <ul id="historyList"></ul>
+        </aside>
+
+        <div class="mode-row">
+          <button class="btn mode-btn active" data-action="set-angle" data-value="DEG">Deg</button>
+          <button class="btn mode-btn" data-action="set-angle" data-value="RAD">Rad</button>
+        </div>
+
+        <div class="keypad">
+          <button class="btn function-btn" data-action="factorial">x!</button>
+          <button class="btn function-btn" data-value="(">(</button>
+          <button class="btn function-btn" data-value=")">)</button>
+          <button class="btn function-btn" data-value="%">%</button>
+          <button class="btn function-btn" data-action="clear">AC</button>
+
+          <button class="btn function-btn" data-action="func" data-value="sin">sin</button>
+          <button class="btn function-btn" data-action="func" data-value="cos">cos</button>
+          <button class="btn function-btn" data-action="func" data-value="tan">tan</button>
+          <button class="btn function-btn" data-action="func" data-value="log">log</button>
+          <button class="btn function-btn" data-action="func" data-value="ln">ln</button>
+
+          <button class="btn function-btn" data-action="sqrt">√</button>
+          <button class="btn function-btn" data-action="const" data-value="pi">π</button>
+          <button class="btn function-btn" data-action="const" data-value="e">e</button>
+          <button class="btn function-btn" data-value="^">x^y</button>
+          <button class="btn operator-btn" data-value="/">÷</button>
+
+          <button class="btn number-btn" data-value="7">7</button>
+          <button class="btn number-btn" data-value="8">8</button>
+          <button class="btn number-btn" data-value="9">9</button>
+          <button class="btn operator-btn" data-value="*">×</button>
+          <button class="btn number-btn" data-value="4">4</button>
+
+          <button class="btn number-btn" data-value="5">5</button>
+          <button class="btn number-btn" data-value="6">6</button>
+          <button class="btn operator-btn" data-value="-">−</button>
+          <button class="btn number-btn" data-value="1">1</button>
+          <button class="btn number-btn" data-value="2">2</button>
+
+          <button class="btn number-btn" data-value="3">3</button>
+          <button class="btn operator-btn" data-value="+">+</button>
+          <button class="btn number-btn zero" data-value="0">0</button>
+          <button class="btn number-btn" data-value=".">.</button>
+          <button class="btn equals-btn" data-action="equals">=</button>
+        </div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
